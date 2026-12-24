@@ -35,7 +35,6 @@ flowchart LR
 
 ##  Screenshots
 
-<img width="1366" height="768" alt="Screenshot (323)" src="https://github.com/user-attachments/assets/6e198dc1-ecae-4d2b-820f-41e8b4490258" />
 <img width="1366" height="768" alt="Screenshot (322)" src="https://github.com/user-attachments/assets/3eddad6b-cb92-455d-8d24-48868bab4319" />
 <img width="1366" height="768" alt="Screenshot (321)" src="https://github.com/user-attachments/assets/6e324005-ac86-4691-967a-20d5d34906a5" />
 <img width="1366" height="768" alt="Screenshot (320)" src="https://github.com/user-attachments/assets/0f03732a-ade7-4c1a-ae34-b184752f769e" />
