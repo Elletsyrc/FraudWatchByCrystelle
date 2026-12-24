@@ -9,7 +9,6 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-random_forest-000000?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-ffffff?style=for-the-badge)
 
-![Landing page](docs/landing.png)
 
 </div>
 
@@ -76,20 +75,6 @@ Optional: `is_fraud` (0 or 1) and `lat`, `lon`. Limit: 20,000 rows, 2 MB.
 
 The analysis text follows fixed rules (not AI). Predictions assume future data
 resembles the imported file.
-
-##  Put it on GitHub
-1. Put your name in `LICENSE`.
-2. Create an empty repository named `fraudwatch` (no README, license or .gitignore).
-3. With Git installed, run these in the project folder:
-
-```bash
-git init
-git add .
-git commit -m "Add Fraudwatch"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/fraudwatch.git
-git push -u origin main
-```
 
 Sign in through the browser or with a personal access token. GitHub Pages can't run Flask.
 
