@@ -34,17 +34,14 @@ flowchart LR
 ```
 
 ##  Screenshots
-**Blank until you import data**
-![Empty dashboard](docs/empty.png)
 
-**Scores and written analysis**
-![Analysis](docs/analysis.png)
-
-<details>
-<summary><b> Show all 13 charts</b></summary>
-
-![Charts](docs/charts.png)
-</details>
+<img width="1366" height="768" alt="Screenshot (323)" src="https://github.com/user-attachments/assets/6e198dc1-ecae-4d2b-820f-41e8b4490258" />
+<img width="1366" height="768" alt="Screenshot (322)" src="https://github.com/user-attachments/assets/3eddad6b-cb92-455d-8d24-48868bab4319" />
+<img width="1366" height="768" alt="Screenshot (321)" src="https://github.com/user-attachments/assets/6e324005-ac86-4691-967a-20d5d34906a5" />
+<img width="1366" height="768" alt="Screenshot (320)" src="https://github.com/user-attachments/assets/0f03732a-ade7-4c1a-ae34-b184752f769e" />
+<img width="1366" height="768" alt="Screenshot (319)" src="https://github.com/user-attachments/assets/1f896c99-fd03-479f-a305-8d020f5153fd" />
+<img width="1366" height="768" alt="Screenshot (318)" src="https://github.com/user-attachments/assets/a33abe25-1304-4959-a285-4d0652481623" />
+<img width="1366" height="768" alt="Screenshot (317)" src="https://github.com/user-attachments/assets/0264051d-5afc-48de-85af-615e722c1e64" />
 
 ##  Run it
 **Windows** (Command Prompt, in the project folder)
@@ -96,17 +93,6 @@ git push -u origin main
 ```
 
 Sign in through the browser or with a personal access token. GitHub Pages can't run Flask.
-
-## Interface
-
-<img width="1366" height="768" alt="Screenshot (323)" src="https://github.com/user-attachments/assets/6e198dc1-ecae-4d2b-820f-41e8b4490258" />
-<img width="1366" height="768" alt="Screenshot (322)" src="https://github.com/user-attachments/assets/3eddad6b-cb92-455d-8d24-48868bab4319" />
-<img width="1366" height="768" alt="Screenshot (321)" src="https://github.com/user-attachments/assets/6e324005-ac86-4691-967a-20d5d34906a5" />
-<img width="1366" height="768" alt="Screenshot (320)" src="https://github.com/user-attachments/assets/0f03732a-ade7-4c1a-ae34-b184752f769e" />
-<img width="1366" height="768" alt="Screenshot (319)" src="https://github.com/user-attachments/assets/1f896c99-fd03-479f-a305-8d020f5153fd" />
-<img width="1366" height="768" alt="Screenshot (318)" src="https://github.com/user-attachments/assets/a33abe25-1304-4959-a285-4d0652481623" />
-<img width="1366" height="768" alt="Screenshot (317)" src="https://github.com/user-attachments/assets/0264051d-5afc-48de-85af-615e722c1e64" />
-
 
 ## Licenses
 [MIT](LICENSE) for this project: reuse is allowed if the copyright notice is kept; no warranty.
