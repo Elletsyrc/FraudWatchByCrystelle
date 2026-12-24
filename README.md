@@ -34,12 +34,12 @@ flowchart LR
 
 ##  Screenshots
 
-<img width="1366" height="768" alt="Screenshot (322)" src="https://github.com/user-attachments/assets/3eddad6b-cb92-455d-8d24-48868bab4319" />
-<img width="1366" height="768" alt="Screenshot (321)" src="https://github.com/user-attachments/assets/6e324005-ac86-4691-967a-20d5d34906a5" />
-<img width="1366" height="768" alt="Screenshot (320)" src="https://github.com/user-attachments/assets/0f03732a-ade7-4c1a-ae34-b184752f769e" />
-<img width="1366" height="768" alt="Screenshot (319)" src="https://github.com/user-attachments/assets/1f896c99-fd03-479f-a305-8d020f5153fd" />
-<img width="1366" height="768" alt="Screenshot (318)" src="https://github.com/user-attachments/assets/a33abe25-1304-4959-a285-4d0652481623" />
 <img width="1366" height="768" alt="Screenshot (317)" src="https://github.com/user-attachments/assets/0264051d-5afc-48de-85af-615e722c1e64" />
+<img width="1366" height="768" alt="Screenshot (318)" src="https://github.com/user-attachments/assets/a33abe25-1304-4959-a285-4d0652481623" />
+<img width="1366" height="768" alt="Screenshot (319)" src="https://github.com/user-attachments/assets/1f896c99-fd03-479f-a305-8d020f5153fd" />
+<img width="1366" height="768" alt="Screenshot (320)" src="https://github.com/user-attachments/assets/0f03732a-ade7-4c1a-ae34-b184752f769e" />
+<img width="1366" height="768" alt="Screenshot (321)" src="https://github.com/user-attachments/assets/6e324005-ac86-4691-967a-20d5d34906a5" />
+<img width="1366" height="768" alt="Screenshot (322)" src="https://github.com/user-attachments/assets/3eddad6b-cb92-455d-8d24-48868bab4319" />
 
 ##  Run it
 **Windows** (Command Prompt, in the project folder)
