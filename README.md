@@ -1,76 +1,107 @@
-# Fraudwatch
+<div align="center">
 
-A Flask dashboard that detects fraudulent card transactions in heavily imbalanced data
-(0.8% fraud) and judges the model by precision and recall. All data is synthetic.
+# 🟢 Fraudwatch 🩷
 
-## Files
+**Finding the fraud hiding in less than 1% of transactions**
+
+![Python](https://img.shields.io/badge/Python-3.11%2B-2ee59d?style=for-the-badge&logo=python&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-web_app-ff4d9d?style=for-the-badge&logo=flask&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-random_forest-000000?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-ffffff?style=for-the-badge)
+
+![Landing page](docs/landing.png)
+
+</div>
+
+## 💡 Why accuracy misleads
+With 0.8% fraud, approving everything scores **99.2% accuracy** and catches **nothing**.
+
+| | Question it answers |
+|---|---|
+| 🟢 **Precision** | Of the alerts, how many were really fraud? |
+| 🩷 **Recall** | Of all the fraud, how much was caught? |
+
+On the sample file at the suggested threshold, the model catches **14 of 16 frauds with 1 false alarm**.
+
+```mermaid
+flowchart LR
+    A[Import CSV]:::g --> B[Score each transaction]:::w --> C{At or above threshold?}:::p
+    C -->|Yes| D[Flag]:::p
+    C -->|No| E[Clear]:::g
+    classDef g fill:#2ee59d,stroke:#000,color:#000
+    classDef p fill:#ff4d9d,stroke:#000,color:#000
+    classDef w fill:#fff,stroke:#000,color:#000
+```
+
+## 🖼️ Screenshots
+**Blank until you import data**
+![Empty dashboard](docs/empty.png)
+
+**Scores and written analysis**
+![Analysis](docs/analysis.png)
+
+<details>
+<summary><b>📊 Show all 13 charts</b></summary>
+
+![Charts](docs/charts.png)
+</details>
+
+## 🚀 Run it
+**Windows** (Command Prompt, in the project folder)
+
+```bat
+py -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python app.py
+```
+
+**Mac or Linux**
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python app.py
+```
+
+Open http://127.0.0.1:5001, go to the dashboard and import `sample_transactions.csv`.
+Stop with Ctrl+C. Charts need an internet connection.
+
+## 📁 Files
 | File | Purpose |
 |---|---|
-| `app.py` | Website (routes, page and styling) |
-| `model.py` | Random forest, threshold choice, metrics |
-| `data.py` | Synthetic data and the sample CSV |
+| `app.py` | Pages, styling and charts |
+| `model.py` | Random forest, metrics and analysis text |
+| `data.py` | Synthetic data (`python data.py` rebuilds the sample) |
 | `sample_transactions.csv` | 2,000 test rows, 16 frauds |
+| `docs/` | README images |
 
-## Run it (Python 3.11 or newer recommended)
-Open a terminal in the project folder.
+**CSV columns:** `amount, hour, distance_km, txns_24h, merchant_risk, is_online`.
+Optional: `is_fraud` (0 or 1) and `lat`, `lon`. Limit: 20,000 rows, 2 MB.
 
-    python -m venv .venv
-    source .venv/bin/activate          # Windows: .venv\Scripts\activate
-    pip install -r requirements.txt
-    python app.py
+The analysis text follows fixed rules (not AI). Predictions assume future data
+resembles the imported file.
 
-Open http://127.0.0.1:5001. You see the landing page; open the dashboard and import a CSV.
-Stop it with Ctrl+C. To test, import `sample_transactions.csv`. Charts need an internet connection (Plotly).
-To recreate that file, run `python data.py`.
+## 🐙 Put it on GitHub
+1. Put your name in `LICENSE`.
+2. Create an empty repository named `fraudwatch` (no README, license or .gitignore).
+3. With Git installed, run these in the project folder:
 
-## Why 99% accuracy can be useless
-With 8 frauds in 1,000 transactions, a "model" that approves everything is 99.2% accurate
-and catches nothing: its recall is 0%.
+```bash
+git init
+git add .
+git commit -m "Add Fraudwatch"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/fraudwatch.git
+git push -u origin main
+```
 
-- **Precision** = caught fraud / everything flagged. Low precision annoys honest customers.
-- **Recall** = caught fraud / all fraud. Low recall loses money.
-- **Threshold**: lowering it usually raises recall and costs precision.
-- **F1** balances the two. **PR-AUC** summarizes them across all thresholds.
+Sign in through the browser or with a personal access token. GitHub Pages can't run Flask.
 
-The data is split 60/20/20 (stratified). The suggested threshold is the best F1 on the
-validation part; results are reported on the separate test part.
+## 📜 Licenses
+[MIT](LICENSE) for this project: reuse is allowed if the copyright notice is kept; no warranty.
+Flask, pandas, NumPy and scikit-learn are BSD-style, Plotly.js is MIT,
+and the Figtree and Unbounded fonts use the SIL Open Font License.
 
-## CSV format
-Required: `amount, hour, distance_km, txns_24h, merchant_risk, is_online`.
-Optional: `is_fraud` (0 or 1) for precision and recall; `lat` and `lon` for the map.
-`hour` is 0–23, `merchant_risk` is 0–1, `is_online` is 0 or 1. Limit: 20,000 rows, 2 MB.
-
-## Put it on GitHub
-1. On github.com choose **New repository**, name it `fraudwatch`, and leave
-   "Add README", ".gitignore" and "License" unchecked (they're already here).
-2. Replace `[Your Name]` in `LICENSE`.
-3. In the project folder, with Git installed:
-
-       git init
-       git add .
-       git commit -m "Add Fraudwatch"
-       git branch -M main
-       git remote add origin https://github.com/YOUR_USERNAME/fraudwatch.git
-       git push -u origin main
-
-GitHub asks you to sign in through the browser or with a personal access token,
-not your account password. GitHub Pages can't run Flask; hosting needs a Python host.
-
-## Licenses
-This project uses the MIT License (see `LICENSE`): others may use, change and share it
-if they keep the copyright notice. It comes with no warranty.
-
-Dependencies keep their own licenses: Flask, pandas, NumPy and scikit-learn use
-BSD-style licenses. The Figtree and Unbounded fonts (loaded from Google Fonts)
-use the SIL Open Font License.
-
-## Limits
-A learning project, not a real fraud system. Synthetic results say nothing about
-real-world performance. It runs locally, has no login, and shares one uploaded file
-across all visitors, so don't expose it publicly or upload real card data.
-
-## Charts and analysis
-The dashboard stays blank until you import data, then draws 13 chart types. The analysis
-text is rule-based (not AI): recall, precision, main signal and alert volume select the
-wording, giving up to 750 combinations. Predictions are simple projections that assume
-future data resembles the imported file. Sample locations are made up. Plotly.js is MIT licensed.
+## ⚠️ Limits
+A learning project on synthetic data with made-up locations. It has no login and shares one
+uploaded file between visitors, so keep it local and never upload real card data.
