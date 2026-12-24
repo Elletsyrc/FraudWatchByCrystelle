@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🟢 Fraudwatch 🩷
+# Fraudwatch 
 
 **Finding the fraud hiding in less than 1% of transactions**
 
@@ -13,13 +13,13 @@
 
 </div>
 
-## 💡 Why accuracy misleads
+##  Why accuracy misleads
 With 0.8% fraud, approving everything scores **99.2% accuracy** and catches **nothing**.
 
 | | Question it answers |
 |---|---|
-| 🟢 **Precision** | Of the alerts, how many were really fraud? |
-| 🩷 **Recall** | Of all the fraud, how much was caught? |
+|  **Precision** | Of the alerts, how many were really fraud? |
+|  **Recall** | Of all the fraud, how much was caught? |
 
 On the sample file at the suggested threshold, the model catches **14 of 16 frauds with 1 false alarm**.
 
@@ -33,7 +33,7 @@ flowchart LR
     classDef w fill:#fff,stroke:#000,color:#000
 ```
 
-## 🖼️ Screenshots
+##  Screenshots
 **Blank until you import data**
 ![Empty dashboard](docs/empty.png)
 
@@ -41,12 +41,12 @@ flowchart LR
 ![Analysis](docs/analysis.png)
 
 <details>
-<summary><b>📊 Show all 13 charts</b></summary>
+<summary><b> Show all 13 charts</b></summary>
 
 ![Charts](docs/charts.png)
 </details>
 
-## 🚀 Run it
+##  Run it
 **Windows** (Command Prompt, in the project folder)
 
 ```bat
@@ -81,7 +81,7 @@ Optional: `is_fraud` (0 or 1) and `lat`, `lon`. Limit: 20,000 rows, 2 MB.
 The analysis text follows fixed rules (not AI). Predictions assume future data
 resembles the imported file.
 
-## 🐙 Put it on GitHub
+##  Put it on GitHub
 1. Put your name in `LICENSE`.
 2. Create an empty repository named `fraudwatch` (no README, license or .gitignore).
 3. With Git installed, run these in the project folder:
@@ -97,11 +97,22 @@ git push -u origin main
 
 Sign in through the browser or with a personal access token. GitHub Pages can't run Flask.
 
-## 📜 Licenses
+## Interface
+
+<img width="1366" height="768" alt="Screenshot (323)" src="https://github.com/user-attachments/assets/6e198dc1-ecae-4d2b-820f-41e8b4490258" />
+<img width="1366" height="768" alt="Screenshot (322)" src="https://github.com/user-attachments/assets/3eddad6b-cb92-455d-8d24-48868bab4319" />
+<img width="1366" height="768" alt="Screenshot (321)" src="https://github.com/user-attachments/assets/6e324005-ac86-4691-967a-20d5d34906a5" />
+<img width="1366" height="768" alt="Screenshot (320)" src="https://github.com/user-attachments/assets/0f03732a-ade7-4c1a-ae34-b184752f769e" />
+<img width="1366" height="768" alt="Screenshot (319)" src="https://github.com/user-attachments/assets/1f896c99-fd03-479f-a305-8d020f5153fd" />
+<img width="1366" height="768" alt="Screenshot (318)" src="https://github.com/user-attachments/assets/a33abe25-1304-4959-a285-4d0652481623" />
+<img width="1366" height="768" alt="Screenshot (317)" src="https://github.com/user-attachments/assets/0264051d-5afc-48de-85af-615e722c1e64" />
+
+
+## Licenses
 [MIT](LICENSE) for this project: reuse is allowed if the copyright notice is kept; no warranty.
 Flask, pandas, NumPy and scikit-learn are BSD-style, Plotly.js is MIT,
 and the Figtree and Unbounded fonts use the SIL Open Font License.
 
-## ⚠️ Limits
+## Limits
 A learning project on synthetic data with made-up locations. It has no login and shares one
 uploaded file between visitors, so keep it local and never upload real card data.
